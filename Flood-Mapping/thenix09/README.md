@@ -11,9 +11,9 @@ To identify and map flood-affected areas using satellite imagery and machine lea
 - Visualize the predicted flood regions.
 
 ## Dataset Source
-I plan to use the Sen1Floods11 dataset, which contains satellite imagery and flood segmentation labels.
+I plan to use the STURM-Flood dataset specified by the DisasterLens project, which uses Sentinel-1 and Sentinel-2 satellite imagery for flood mapping.
 
-Dataset: https://github.com/cloudtostreet/Sen1Floods11
+Project reference: https://github.com/opencodeiiita/DisasterLens
 
 ## Tools and Technologies
 - Python
