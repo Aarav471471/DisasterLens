@@ -16,8 +16,7 @@ To explore satellite imagery and develop machine learning-based approaches for d
 6. Evaluate and visualize the results.
 
 ## Dataset Source
-STURM-Flood dataset.
-
+STURM-Flood dataset: https://zenodo.org/records/12748983
 ## Tools and Technologies
 - Python
 - Jupyter Notebook
