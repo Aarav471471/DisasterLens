@@ -12,6 +12,15 @@ Our goal is to explore Machine Learning and Deep Learning techniques for detecti
 - Experimentation with ML and DL models.
 - Evaluation and visualization of predicted flood regions.
 
+## 📂 Dataset
+
+The dataset used for our initial experiments is available through the following sources:
+
+- **Kaggle:** [Satellite Imagery Dataset for Flood Mapping](https://www.kaggle.com/datasets/cosmicvoyager06/satellite-imagery-dataset-for-flood-mapping)
+- **Original Source:** [Zenodo – Flood Dataset](https://zenodo.org/records/12748983)
+
+Please refer to the original source for dataset details, licensing, and usage information.
+
 ## Contributions
 
 Each contributor will have an individual workspace to maintain their:
@@ -21,4 +30,5 @@ Each contributor will have an individual workspace to maintain their:
 - Experiments and results
 
 Large datasets should not be uploaded directly to GitHub.
-Let's build FloodMapper together!
+
+Let's build FloodMapper together! 🌊
